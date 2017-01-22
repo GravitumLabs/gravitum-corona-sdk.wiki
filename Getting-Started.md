@@ -83,6 +83,18 @@ analytics.SetUserBirthday(17,11,1986)
 analytics.initWithData("<Project Token>","<Project Secret>","<Reserved for Future>",iOSData,listener) -- Gravitum Event listener
 ```
 
+Also add the following to your build.settings file in the Corona project.
+
+```cs
+iphone =
+    {
+        plist =
+            {
+                CoronaDelegates = { "GravitumNotificationsDelegate" },
+            }
+    }
+```
+
 For notification support with APNs, use a lua listener as under to ensure initialization and registration are done correctly.
 
 ```cs
