@@ -87,19 +87,19 @@ For notification support with APNs, use a lua listener as under to ensure initia
 
 ```cs
 local function onNotification(event)
-	if event.type == "remoteRegistration" then
-                local iOSData = {}
-                iOSData.devicePushToken = event.token
-                analytics.initWithData("<Project Id>","<Project Key>","<Reserved for Future>",iOSData,listener)
+    if event.type == "remoteRegistration" then
+        local iOSData = {}
+        iOSData.devicePushToken = event.token
+        analytics.initWithData("<Project Id>","<Project Key>","<Reserved for Future>",iOSData,listener)
 		
-		local message = "This app has successfully registered for APNs."
-		native.showAlert("Information", message, { "OK" })
-	else
-		-- A push notification has just been received. Print it to the log.
-		print("### --- Notification Event ---")
-		local message = "Push notification received from APNs."
-		native.showAlert("Information", message, { "OK" })
-        end
+        local message = "This app has successfully registered for APNs."
+        native.showAlert("Information", message, { "OK" })
+    else
+        -- A push notification has just been received. Print it to the log.
+        print("### --- Notification Event ---")
+        local message = "Push notification received from APNs."
+        native.showAlert("Information", message, { "OK" })
+    end
 end
 Runtime:addEventListener("notification", onNotification)
 ```
