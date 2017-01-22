@@ -68,6 +68,9 @@ One more specific Analytics event type is Monetary event. The common approach is
 analytics.sendPurchaseEvent("buycoins",0.99,"USD")
 ```
 
+For Push Notificaiton you will need to add the udpates to AndroidManifest file and permissions as described on here:
+(Android SDK Setup)[https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Gravitum-Push-Android]
+
 ### SDK Installation for iOS ###
 
 Add this during the initialization phase of the App or when you have all the relevant data available, if you need to gather the optional metadata. The initialization step for iOS is a bit different so please note the example below.
