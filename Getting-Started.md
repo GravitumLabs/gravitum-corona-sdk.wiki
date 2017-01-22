@@ -35,7 +35,7 @@ analytics.SetCustomFields(custom)
 analytics.init("<Project Code>","<Project Key>","<GCM Id>",listener) --Push notification listener
 ```
 
-**Important:** All the method calls before *Gravitum.Init* are optional methods. These methods used to set additional user metadata. Let's take a brief review of the optional methods.
+**Important:** All the method calls before *analytics.Init* are optional methods. These methods are used to set additional user metadata. Let's take a brief review of the optional methods.
 
 * The very first optional method is *SetUserId*. You may provide your own user id in certain cases (e.g. you want to use Google Play Services/Game Center player id as the unique user id for Gravitum service or you have your own web server with the custom player authentication), otherwise, it will be generated automatically. Just make sure, that the Id you provide will be unique for each user.
 
@@ -45,9 +45,9 @@ analytics.init("<Project Code>","<Project Key>","<GCM Id>",listener) --Push noti
 
 * If you have your own push notifications service implementation, you may use *SetDevicePushToken* method to provide the unique Id for each user device. If you don't pass any particular token, the Gravitum will generate push token by itself according to the Google Cloud Messaging SenderId you provided with the Init method.
 
-* Last two *SetBirthday* and *SetGender* speak for themselves. Provide the user birthday via *System.DateTime* object and user gender via Gravitum.Analytics.Gender enum.
+* Last two *SetBirthday* and *SetGender* speak for themselves. Provide them as shown above in the example.
 
-* You can set custom unique fields for each user. This fields will be used for filtering the segments from the audience of your application. **Important:** You can set up to 15 custom fields for each user.
+* You can set custom unique fields for each user. These fields will be used for filtering the segments from the audience of your application. **Important:** You can set up to 15 custom fields for each user. Only supported on Android.
 
 Now we are done with SDK initialization and are ready to setup events tracking.
 
