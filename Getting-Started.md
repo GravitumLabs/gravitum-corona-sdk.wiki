@@ -31,7 +31,7 @@ local custom = {} -- Your own custom values
 custom.val1 = "test1"
 custom.val2 = 5567
 analytics.SetCustomFields(custom)	
-analytics.init("<Project Code>","<Project Key>","<GCM Id>",listener) -- Gravitum Event listener
+analytics.init("<Project Token>","<Project Secret>","<GCM Id>",listener) -- Gravitum Event listener
 ```
 
 **Important:** All the method calls before *analytics.Init* are optional methods. These methods are used to set additional user metadata. Let's take a brief review of the optional methods.
@@ -80,7 +80,7 @@ iOSData.gender = "female" -- or "male"
 iOSData.facebookId = "<FacebookId>"
 iOSData.devicePushToken = "<APNs Push Token or 3rdParty>" --
 analytics.SetUserBirthday(17,11,1986)
-analytics.initWithData("<Project Id>","<Project Key>","<Reserved for Future>",iOSData,listener) -- Gravitum Event listener
+analytics.initWithData("<Project Token>","<Project Secret>","<Reserved for Future>",iOSData,listener) -- Gravitum Event listener
 ```
 
 For notification support with APNs, use a lua listener as under to ensure initialization and registration are done correctly.
