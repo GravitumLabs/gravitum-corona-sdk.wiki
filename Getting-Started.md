@@ -10,7 +10,7 @@ This is a getting started guide for utilizing Gravitum SDK for Corona enterprise
 
 
 ### SDK Installation for Android ###
-Import the Gravitum Corona enterprise plugin jar to your Corona enterprise project like any other jar library. You will also need to import the gravitum sdk core library and other dependencies as described on https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Getting-Started.
+Import the Gravitum Corona enterprise plugin jar to your Corona enterprise project like any other jar library. You will also need to import the gravitum sdk core library (gravitum.core-v2.0.0.aar) and other dependencies as described on https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Getting-Started.
 
 You can find the *App Token* and *App Secret* in your Gravitum Developer Dashboard.
 *Sender ID* you can find in your Google Play Developer Console (more information [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup)).
