@@ -55,30 +55,19 @@ To send custom event use following code sample. You can provide any event data y
 What data to send with analytics event depends on your game project. It is important that you think through the types of events you want to send up and the structure of the data associated with each event.
 
 ```cs
-//Example 1: Send a Generic test event "GenericTest"
-Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add ("custom_string_data", "string_data");
-eventData.Add ("custom_int_data", 10101);
-Gravitum.Analytics.SendEvent ("GenericTest", eventData);
-
-//Example 2: Send player progress data on starting a new game level via a "gameProgress" event type
-Dictionary<string, object> gameProgressData = new Dictionary<string, object> ();
-gameProgressData.Add ("Action", "Start");
-gameProgressData.Add ("Level", currentLevel);
-Gravitum.Analytics.SendEvent ("gameProgress", gameProgressData);
+analytics.sendEvent("first_test_message")
+local data = {}
+data.name = "testname"
+data.value = 2123
+data.boolval = true
+data.floatval = 12.323123
+analytics.sendEvent("datatable_test",data)
 ```
 One more specific Analytics event type is Monetary event. The common approach is to track In-App Purchases with this event. Please send this event for every successful In-App Purchase, provide the product Id, price and the currency code of the real In-App Purchase. All these events are colected and presented in the Purchases section of the Gravitum Dashboard.
 
 ```cs
-
-Gravitum.Analytics.SendMonetaryEvent("coins", 0.99f, "USD");
+analytics.sendPurchaseEvent("buycoins",0.99,"USD")
 ```
 
 **Important:** You shouldn't send any event for tracking session length.
 All the duration tracking events will be sent under the hood. Game session metrics are available on your Gravitum Developer Dashboard.
-
-If you need more detailed information about each API, you can find all the SDK API References [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/API-Reference).
-
-### Integration Testing ###
-The next step is to test that the SDK is sending data up to our server. The Gravitum SDK comes with a test scene to test successful integration.
-Next Step: [Sample Scene](test project)
