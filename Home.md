@@ -5,6 +5,6 @@ Gravitum is a player retention platform for game developers. Please see the page
 Start Here :[Getting Started](https://github.com/GravitumLabs/gravitum-corona-sdk/wiki/Getting-Started)
 
 ### API Reference
-Android Setup: [GCM Setup](https://github.com/GravitumLabs/gravitum-corona-sdk/wiki/Android-Platform-Setup)
+Android Setup: [GCM Setup](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup)
 
-IOS Setup: [iOS Setup] (https://github.com/GravitumLabs/gravitum-corona-sdk/wiki/iOS-Platform-Setup)
+IOS Setup: [iOS Setup] (https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/iOS-Platform-Setup)
