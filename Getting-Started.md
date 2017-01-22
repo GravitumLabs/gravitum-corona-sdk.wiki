@@ -10,6 +10,8 @@ This is a getting started guide for utilizing Gravitum SDK for Corona enterprise
 
 
 ### SDK Installation for Android ###
+Import the Gravitum Corona enterprise plugin jar to your Corona enterprise project like any other jar library.
+
 You can find the *App Token* and *App Secret* in your Gravitum Developer Dashboard.
 *Sender ID* you can find in your Google Play Developer Console (more information [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup)).
 
@@ -72,6 +74,7 @@ For Push Notificaiton you will need to add the udpates to AndroidManifest file a
 [Android SDK Setup](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Gravitum-Push-Android)
 
 ### SDK Installation for iOS ###
+Import the Gravitum Corona Enterprise iOS plugin to your Xcode project like any other .a library.
 
 Add this during the initialization phase of the App or when you have all the relevant data available, if you need to gather the optional metadata. The initialization step for iOS is a bit different so please note the example below.
 
