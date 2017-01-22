@@ -1,6 +1,6 @@
 *Gravitum* is a high volume and reliable player retention platform for mobile applications. We support all major native and mobile platforms by providing dedicated SDKs for each platform. And an online dashboard for analytics monitoring and push campaigns flow setup.
 
-This is a getting started guide for utilizing Gravitum SDK for enterprise.
+This is a getting started guide for utilizing Gravitum SDK for Corona enterprise.
 
 ### Platform Specific Configuration ###
 
@@ -22,7 +22,17 @@ In the first scene that is loaded when your game is opened, add the following co
 
 
 ```cs
-LUA CODE
+analytics.SetUserId("<UserId>")
+analytics.SetUserName("<UserName>")
+analytics.SetDevicePushToken("<3rdPartyPushToken>")
+analytics.SetFacebookId("<FacebookId>")
+analytics.SetUserGender("female") --or "male"
+analytics.SetUserBirthday(06,12,1986) -- dd,MM,yyyy
+local custom = {} -- Your own custom values
+custom.val1 = "test1"
+custom.val2 = 5567
+analytics.SetCustomFields(custom)	
+analytics.init("<Project Code>","<Project Key>","<GCM Id>",listener) --Push notification listener
 ```
 
 **Important:** All the method calls before *Gravitum.Init* are optional methods. These methods used to set additional user metadata. Let's take a brief review of the optional methods.
