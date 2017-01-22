@@ -18,8 +18,7 @@ Now you are ready to start programming.
 
 ### Programming guidelines ###
 
-In the first scene that is loaded when your game is opened, add the following code to an object that is enabled in the scene. You can create a new Script file or add it to an existing Script like your own *GameController* or *TitleScreenController* that you may have already created.
-
+Add this during the initialization phase of the App or when you have all the relevant data available, if you need to gather the optional metadata.
 
 ```cs
 analytics.SetUserId("<UserId>")
@@ -32,7 +31,7 @@ local custom = {} -- Your own custom values
 custom.val1 = "test1"
 custom.val2 = 5567
 analytics.SetCustomFields(custom)	
-analytics.init("<Project Code>","<Project Key>","<GCM Id>",listener) --Push notification listener
+analytics.init("<Project Code>","<Project Key>","<GCM Id>",listener) -- Gravitum Event listener
 ```
 
 **Important:** All the method calls before *analytics.Init* are optional methods. These methods are used to set additional user metadata. Let's take a brief review of the optional methods.
@@ -68,6 +67,44 @@ One more specific Analytics event type is Monetary event. The common approach is
 ```cs
 analytics.sendPurchaseEvent("buycoins",0.99,"USD")
 ```
+
+### SDK Installation for iOS ###
+
+Add this during the initialization phase of the App or when you have all the relevant data available, if you need to gather the optional metadata. The initialization step for iOS is a bit different so please note the example below.
+
+```cs
+local iOSData = {}
+iOSData.userId = "<UserId>"
+iOSData.userName = "<UserName>"
+iOSData.gender = "female" -- or "male"
+iOSData.facebookId = "<FacebookId>"
+iOSData.devicePushToken = "<APNs Push Token or 3rdParty>" --
+analytics.SetUserBirthday(17,11,1986)
+analytics.initWithData("<Project Id>","<Project Key>","<Reserved for Future>",iOSData,listener) -- Gravitum Event listener
+```
+
+For notification support with APNs, use a lua listener as under to ensure initialization and registration are done correctly.
+
+```cs
+local function onNotification(event)
+	if event.type == "remoteRegistration" then
+                local iOSData = {}
+                iOSData.devicePushToken = event.token
+                analytics.initWithData("<Project Id>","<Project Key>","<Reserved for Future>",iOSData,listener)
+		
+		local message = "This app has successfully registered for APNs."
+		native.showAlert("Information", message, { "OK" })
+	else
+		-- A push notification has just been received. Print it to the log.
+		print("### --- Notification Event ---")
+		local message = "Push notification received from APNs."
+		native.showAlert("Information", message, { "OK" })
+        end
+end
+Runtime:addEventListener("notification", onNotification)
+```
+
+**Important:** For sending events and tracking, the calls are same as for Android, so please refer to the Android guide above which also covers details of optional parameters.
 
 **Important:** You shouldn't send any event for tracking session length.
 All the duration tracking events will be sent under the hood. Game session metrics are available on your Gravitum Developer Dashboard.
