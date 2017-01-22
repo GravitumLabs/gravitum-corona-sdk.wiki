@@ -15,7 +15,6 @@ Import the Gravitum Corona enterprise plugin jar to your Corona enterprise proje
 You can find the *App Token* and *App Secret* in your Gravitum Developer Dashboard.
 *Sender ID* you can find in your Google Play Developer Console (more information [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup)).
 
-
 Now you are ready to start programming.
 
 ### Programming guidelines ###
@@ -70,7 +69,7 @@ One more specific Analytics event type is Monetary event. The common approach is
 analytics.sendPurchaseEvent("buycoins",0.99,"USD")
 ```
 
-For Push Notificaiton you will need to add the udpates to AndroidManifest file and permissions as described on here:
+**Important:** For Push Notification you will need to add the udpates to AndroidManifest file and permissions as described on here:
 [Android SDK Setup](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Gravitum-Push-Android)
 
 ### SDK Installation for iOS ###
@@ -101,7 +100,7 @@ iphone =
     }
 ```
 
-For notification support with APNs, use a lua listener as under to ensure initialization and registration are done correctly.
+**Important:** For notification support with APNs, use a lua listener as under to ensure initialization and registration are done correctly.
 
 ```cs
 local function onNotification(event)
