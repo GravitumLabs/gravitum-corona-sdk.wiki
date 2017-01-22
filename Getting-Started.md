@@ -69,7 +69,7 @@ analytics.sendPurchaseEvent("buycoins",0.99,"USD")
 ```
 
 For Push Notificaiton you will need to add the udpates to AndroidManifest file and permissions as described on here:
-(Android SDK Setup)[https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Gravitum-Push-Android]
+[Android SDK Setup](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Gravitum-Push-Android)
 
 ### SDK Installation for iOS ###
 
