@@ -74,7 +74,7 @@ For Push Notificaiton you will need to add the udpates to AndroidManifest file a
 [Android SDK Setup](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Gravitum-Push-Android)
 
 ### SDK Installation for iOS ###
-Import the Gravitum Corona Enterprise iOS plugin to your Xcode project like any other .a library.
+Import the Gravitum Corona Enterprise iOS plugin to your Xcode project like any other .a library and import the Gravitum analytics as described on https://github.com/GravitumLabs/gravitum-ios-sdk/wiki/Getting%20Started
 
 Add this during the initialization phase of the App or when you have all the relevant data available, if you need to gather the optional metadata. The initialization step for iOS is a bit different so please note the example below.
 
