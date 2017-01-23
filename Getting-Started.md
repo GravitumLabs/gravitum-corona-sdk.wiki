@@ -10,7 +10,7 @@ This is a getting started guide for utilizing Gravitum SDK for Corona enterprise
 
 
 ### SDK Installation for Android ###
-Import the Gravitum Corona enterprise plugin jar to your Corona enterprise project like any other jar library. You will also need to import the gravitum sdk core library (gravitum.core-v2.0.0.aar) and other dependencies as described on https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Getting-Started.
+Import the Gravitum Corona enterprise plugin jar to your Corona enterprise project like any other jar library. You will also need to import the gravitum sdk core android library and other dependencies as described on https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Getting-Started.
 
 You can find the *App Token* and *App Secret* in your Gravitum Developer Dashboard.
 *Sender ID* you can find in your Google Play Developer Console (more information [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup)).
@@ -73,7 +73,7 @@ analytics.sendPurchaseEvent("buycoins",0.99,"USD")
 [Android SDK Setup](https://github.com/GravitumLabs/gravitum-android-sdk/wiki/Gravitum-Push-Android)
 
 ### SDK Installation for iOS ###
-Import the Gravitum Corona Enterprise iOS plugin to your Xcode project like any other .a library and import the Gravitum analytics as described on https://github.com/GravitumLabs/gravitum-ios-sdk/wiki/Getting%20Started
+Import the Gravitum Corona Enterprise iOS plugin to your Xcode project like any other .a library and import the Gravitum analytics library as described on https://github.com/GravitumLabs/gravitum-ios-sdk/wiki/Getting%20Started
 
 Add this during the initialization phase of the App or when you have all the relevant data available, if you need to gather the optional metadata. The initialization step for iOS is a bit different so please note the example below.
 
