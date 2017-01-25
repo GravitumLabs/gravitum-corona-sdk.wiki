@@ -105,10 +105,6 @@ iphone =
 ```cs
 local function onNotification(event)
     if event.type == "remoteRegistration" then
-        local iOSData = {}
-        iOSData.devicePushToken = event.token
-        analytics.initWithData("<Project Id>","<Project Key>","<Reserved for Future>",iOSData,listener)
-		
         local message = "This app has successfully registered for APNs."
         native.showAlert("Information", message, { "OK" })
     else
